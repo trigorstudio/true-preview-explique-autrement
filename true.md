@@ -8,8 +8,11 @@ Un même concept expliqué de mille façons. Chaque contribution ajoute une cart
 
 - **PEGI** : 7
 - **Permissivité** : Modéré
-- **Images** : oui
+- **Images** : fichier, caméra, IA
 - **JavaScript** : oui
+- **Sons** : oui
+- **Aperçu avant ajout** : oui
+- **Texte dans les images** : non
 - **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : non
