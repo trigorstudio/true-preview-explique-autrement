@@ -23,6 +23,8 @@ Un même concept expliqué de mille façons. Chaque contribution ajoute une cart
 - **Drogues / alcool** : non
 - **Jeux d'argent** : non
 - **Discrimination / haine** : non
+- **Langue du créateur** : français
+- **Exemple de suggestion** : classer les cartes par niveau de difficulté
 
 ## Priorités primordiales
 
