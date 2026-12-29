@@ -1,0 +1,37 @@
+.meta-build{position:absolute;inset:0;width:100%;height:100%;background:transparent;pointer-events:none;overflow:hidden}
+.meta-build svg{width:100%;height:100%;display:block}
+.mb-ground{fill:#7a6a52;opacity:.45}
+.mb-glow{animation:mbGlow 7s ease-in-out infinite}
+.mb-b{fill:#f2a94b;stroke:#ffd79a;stroke-width:1;transform-box:fill-box;transform-origin:center;animation:mbAssemble 7s ease-in-out infinite}
+.mb-b1{--dx:-150px;--dy:-40px;animation-delay:0s}
+.mb-b2{--dx:0px;--dy:-120px;animation-delay:.35s}
+.mb-b3{--dx:150px;--dy:-40px;animation-delay:.7s}
+.mb-b4{--dx:-120px;--dy:-90px;animation-delay:1.05s;fill:#e8983a}
+.mb-b5{--dx:0px;--dy:-150px;animation-delay:1.4s;fill:#e8983a}
+.mb-b6{--dx:120px;--dy:-90px;animation-delay:1.75s;fill:#e8983a}
+.mb-b7{--dx:-90px;--dy:-140px;animation-delay:2.1s;fill:#dc8a30}
+.mb-b8{--dx:90px;--dy:-140px;animation-delay:2.45s;fill:#dc8a30}
+.mb-dot{fill:#ffd79a;opacity:.7;animation:mbDrift 5s ease-in-out infinite}
+.mb-d1{animation-delay:.4s}
+.mb-d2{animation-delay:1.6s}
+.mb-d3{animation-delay:2.8s}
+@keyframes mbAssemble{
+0%{transform:translate(var(--dx),var(--dy)) scale(.45);opacity:0}
+12%{opacity:1}
+45%{transform:translate(0,0) scale(1.09)}
+53%{transform:translate(0,0) scale(1)}
+86%{transform:translate(0,0) scale(1);opacity:1}
+100%{transform:translate(0,0) scale(1);opacity:0}
+}
+@keyframes mbGlow{
+0%,20%{opacity:.15}
+55%{opacity:.85}
+85%{opacity:.8}
+100%{opacity:.15}
+}
+@keyframes mbDrift{
+0%{transform:translate(0,0);opacity:0}
+25%{opacity:.75}
+70%{transform:translate(90px,-40px);opacity:.6}
+100%{transform:translate(120px,-60px);opacity:0}
+}
