@@ -1,0 +1,19 @@
+{
+  "name": "briques-du-metabolisme",
+  "createdAt": "2026-12-29T12:53:51.343Z",
+  "concept": {
+    "id": "metabolisme",
+    "name": "Métabolisme"
+  },
+  "texts": {
+    "fr": "Le métabolisme, c'est aussi ce qui se construit : des briques venues de partout s'assemblent une à une pour former une tour. Ce que tu manges devient tes muscles, tes os, ta peau.",
+    "en": "Metabolism is also what gets built: bricks arriving from all around snap together one by one into a tower. What you eat turns into your muscles, bones and skin.",
+    "zh": "新陈代谢也是建造：来自各处的小砖块一块块拼成一座塔。你吃下的东西变成了肌肉、骨骼和皮肤。",
+    "es": "El metabolismo también es lo que se construye: ladrillos que llegan de todas partes se ensamblan uno a uno en una torre. Lo que comes se vuelve músculos, huesos y piel.",
+    "hi": "चयापचय वह भी है जो बनता है: हर ओर से आती ईंटें एक-एक कर जुड़कर मीनार बनाती हैं। आप जो खाते हैं, वही मांसपेशी, हड्डी और त्वचा बन जाता है।"
+  },
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "Métabolisme, c'est ce qui se crée",
+  "supersedes": []
+}
